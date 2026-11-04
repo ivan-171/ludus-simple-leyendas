@@ -1,10 +1,18 @@
-LUDUS 3 · IMÁGENES INTEGRADAS
+LUDUS 4 · COMBATES Y REGISTRO
 
 1. Descomprime el ZIP.
-2. Sube sus ocho archivos a la raíz del repositorio de GitHub.
+2. Sube sus ocho archivos a la raíz del mismo repositorio de GitHub.
 3. Sustituye los archivos existentes con los mismos nombres.
 4. Espera a que Pages termine de publicar y recarga la web.
 
-No hay carpetas que crear ni imágenes sueltas que ordenar: todo el juego y sus gráficos están dentro de index.html. Los archivos antiguos sueltos pueden permanecer; esta edición no los necesita.
+NOVEDADES
+- Pantalla inicial Combates: lista ordenable con V, D, fama, Elo y poder.
+- Marca + en las filas para elegir a los participantes y simula desde la misma pantalla.
+- Interruptor A muerte en la cabecera, activo por defecto. Torneos siempre seguros.
+- Registro desplegable: resultados, muertes con responsable, indultos, liberaciones y otras hazañas.
+- En móvil abre Registro desde el botón inferior derecho.
 
-Conserva el mismo sistema de guardado local y las mismas reglas de Ludus 3. El manual se abre desde Opciones.
+COMPATIBILIDAD
+Se conservan los guardados de Ludus 3. En guardados anteriores se activa una vez el nuevo default de muerte; después se respeta la elección del interruptor. El archivo histórico existente se incorpora al registro.
+
+Las imágenes y fuentes siguen integradas en index.html. No hay carpetas de assets que subir. El manual está en MANUAL.html y en Opciones.
