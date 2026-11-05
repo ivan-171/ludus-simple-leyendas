@@ -1,18 +1,17 @@
-LUDUS 4 · COMBATES Y REGISTRO
+LUDUS 5 · TORNEOS Y ARENA
 
+PUBLICAR
 1. Descomprime el ZIP.
-2. Sube sus ocho archivos a la raíz del mismo repositorio de GitHub.
-3. Sustituye los archivos existentes con los mismos nombres.
-4. Espera a que Pages termine de publicar y recarga la web.
+2. Sube sus ocho archivos a la raíz del mismo repositorio de GitHub, sustituyendo los anteriores.
+3. Espera a que Pages publique y recarga.
 
-NOVEDADES
-- Pantalla inicial Combates: lista ordenable con V, D, fama, Elo y poder.
-- Marca + en las filas para elegir a los participantes y simula desde la misma pantalla.
-- Interruptor A muerte en la cabecera, activo por defecto. Torneos siempre seguros.
-- Registro desplegable: resultados, muertes con responsable, indultos, liberaciones y otras hazañas.
-- En móvil abre Registro desde el botón inferior derecho.
+TORNEOS
+Torneo abre una pantalla propia. Elige participantes (al azar, mejores Elo o combinación de elegidos y relleno), tamaño y distribución (cuadrantes equilibrados, sorteo, rivales cercanos o manual). Crear torneo guarda el cuadro. Cada botón simula solo una ronda; los ganadores avanzan a sus nuevas plazas. Puedes recargar y reanudar. Los torneos siguen sin muertes.
 
-COMPATIBILIDAD
-Se conservan los guardados de Ludus 3. En guardados anteriores se activa una vez el nuevo default de muerte; después se respeta la elección del interruptor. El archivo histórico existente se incorpora al registro.
+BATTLE ROYALE
+Todos contra todos en una sola arena a muerte. Ocho luchadores pueden atacar a cualquier rival vivo. Se ven nombres, sprites, salud, atacante, objetivo y bajas. Se mantiene el indulto del último derrotado y la propuesta de libertad del ganador. No hay sustitutos durante la pelea.
 
-Las imágenes y fuentes siguen integradas en index.html. No hay carpetas de assets que subir. El manual está en MANUAL.html y en Opciones.
+DUELOS Y CONTROLES
+Simular 1 abre el combate visual en pausa. Ver 1 lo inicia. Puedes pausar, avanzar un paso, elegir velocidad o saltar al resultado. Recargar conserva el avance y vuelve en pausa. Las tandas rápidas siguen disponibles desde la lista.
+
+Se conservan los guardados anteriores, la lista principal con estadísticas, el registro y los recursos gráficos integrados. El manual está incluido y se abre desde Opciones.

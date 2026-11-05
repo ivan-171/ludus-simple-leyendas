@@ -1,8 +1,86 @@
 {
-  "edition": "Ludus 4 · Combates y registro",
-  "date": "2026-11-04",
-  "engine": {
-    "date": "2026-11-04T08:01:32.198Z",
+  "edition": "Ludus 5 · Torneos y arena",
+  "date": "2026-11-05",
+  "engine_live": {
+    "date": "2026-11-05T14:22:17.843Z",
+    "assertions": 2843,
+    "checks": [
+      {
+        "name": "Preparar cuadro no altera RNG, récords ni historial",
+        "pass": true
+      },
+      {
+        "name": "Selección manual combinada con relleno aleatorio o por Elo",
+        "pass": true
+      },
+      {
+        "name": "Cabezas de serie: los cuatro mejores en cuadrantes distintos, los dos primeros en mitades distintas",
+        "pass": true
+      },
+      {
+        "name": "Torneos 4, 8 y 16 avanzan una sola ronda, sin campeón ni recompensas anticipadas",
+        "pass": true
+      },
+      {
+        "name": "Los ganadores alimentan exactamente los cruces siguientes",
+        "pass": true
+      },
+      {
+        "name": "Cuadro en curso bloquea eventos y modificaciones; se puede anular antes de empezar",
+        "pass": true
+      },
+      {
+        "name": "Más Allá interactivo: segunda oportunidad solo tras la final",
+        "pass": true
+      },
+      {
+        "name": "Combate visual no declara ganador, no suma estadísticas ni mata antes de avanzar",
+        "pass": true
+      },
+      {
+        "name": "BR real de todos contra todos: actores y objetivos variados, bajas durante la pelea y sin relleno prematuro",
+        "pass": true
+      },
+      {
+        "name": "Paso a paso, avance agrupado y salto producen el mismo duelo y ninguna recompensa duplicada",
+        "pass": true
+      },
+      {
+        "name": "Duelo mortal y amistoso respetan la regla capturada al comenzar",
+        "pass": true
+      },
+      {
+        "name": "Olimpo visual e interactivo mantiene inmortales y atributos congelados",
+        "pass": true
+      },
+      {
+        "name": "Persistencia del cursor y de las muertes: recargar no repite acciones ni mata dos veces",
+        "pass": true
+      },
+      {
+        "name": "Regresión: tandas rápidas, torneos seguros y registro siguen funcionando",
+        "pass": true
+      },
+      {
+        "name": "Simulación rápida y combate visual producen el mismo resultado, progresión y destinos",
+        "pass": true
+      },
+      {
+        "stress": {
+          "events": 400,
+          "bouts": 1204,
+          "dead": 1031,
+          "olympus": 35
+        }
+      },
+      {
+        "name": "Estrés de sesiones: 400 eventos mixtos con guardado a mitad de cada ronda o baja",
+        "pass": true
+      }
+    ]
+  },
+  "engine_regression": {
+    "date": "2026-11-05T14:24:34.435Z",
     "checks": [
       {
         "name": "Duelo por defecto a muerte, responsable nombrado y ocho plazas rellenadas",
@@ -47,209 +125,78 @@
     ]
   },
   "browser": {
-    "method": "Interacciones reales mediante navegador gestionado; observaciones DOM y capturas internas",
+    "method": "Controles reales mediante navegador gestionado y verificación de DOM y capturas internas",
     "checks": [
       {
-        "name": "Combates es la pantalla inicial",
+        "name": "Torneo abre pantalla propia con avance de cuadro sin combates registrados",
         "pass": true
       },
       {
-        "name": "Cada una de las ocho filas muestra V, D, fama, Elo y poder",
+        "name": "Selección manual combinable y ocho selectores de plaza",
         "pass": true
       },
       {
-        "name": "Ordenar por poder y seleccionar dos desde la lista",
+        "name": "Intercambiar dos plazas conserva ocho participantes distintos",
         "pass": true
       },
       {
-        "name": "Duelo mortal: muerte nombrada y sustituto",
+        "name": "Crear cuadro no resuelve combates",
         "pass": true
       },
       {
-        "name": "Filtro de muertes muestra la muerte registrada",
+        "name": "Simular cuartos disputa cuatro cruces y deja las semifinales pendientes",
         "pass": true
       },
       {
-        "name": "Torneo seguro conserva ocho disponibles",
+        "name": "Recarga entre rondas conserva exactamente el cuadro",
         "pass": true
       },
       {
-        "name": "Tanda de veinte da veinte eventos y el registro recoge veinticuatro combates acumulados con los cuatro previos",
+        "name": "Volver a lista bloquea nueva pelea y permite reanudar el torneo",
         "pass": true
       },
       {
-        "name": "Desactivar el interruptor se conserva tras recargar",
+        "name": "Semifinales y final actualizan posiciones y campeón",
         "pass": true
       },
       {
-        "name": "Vistas de iframe de 390 y 360 px: 40 métricas y sin desbordamiento horizontal",
+        "name": "BR muestra ocho luchadores simultáneos en una sola arena",
         "pass": true
       },
       {
-        "name": "Registro accesible desde la barra inferior móvil y filtrable",
+        "name": "Autoavance muestra ataques, objetivos, salud y bajas con contador descendente",
         "pass": true
       },
       {
-        "name": "Liberación manual produce entrada fue liberado",
+        "name": "Final del BR mantiene indulto y libertad, y rellena ocho plazas tras decidir",
         "pass": true
       },
       {
-        "name": "Resumen animado puede saltarse hasta el ganador",
+        "name": "Duelo a muerte muestra dos participantes y el responsable de la muerte",
+        "pass": true
+      },
+      {
+        "name": "Pausa y recarga conservan la salud de ambos rivales; vuelve en pausa",
+        "pass": true
+      },
+      {
+        "name": "Torneo móvil y BR a 390 y 360 px sin desplazamiento horizontal",
+        "pass": true
+      },
+      {
+        "name": "Sprites y fondo de arena visibles en móvil",
+        "pass": true
+      },
+      {
+        "name": "Sin errores de aplicación en la consola; se excluyen errores de extensiones del navegador",
         "pass": true
       }
     ],
-    "mobile_viewports": [
+    "mobile_views": [
       390,
       360
     ],
     "physical_iPhone_tested": false
   },
-  "previous_version_reference": {
-    "edition": "Ludus 3",
-    "note": "Pruebas históricas de referencia; no se presentan como una nueva ejecución de esta edición.",
-    "engine": {
-      "date": "2026-10-22T13:41:12.829Z",
-      "checks": 57639,
-      "results": [
-        {
-          "name": "Inicio: ocho plazas, nombres únicos, estados persistentes",
-          "pass": true,
-          "ms": 11
-        },
-        {
-          "name": "Reproducción determinista y BR con clasificación completa",
-          "pass": true,
-          "ms": 97
-        },
-        {
-          "name": "Amistosos y torneos nunca matan, aunque se solicite mortalidad",
-          "pass": true,
-          "ms": 111
-        },
-        {
-          "name": "Torneos 4, 8 y 16: cuadros, campeón, bonus y hazañas una sola vez",
-          "pass": true,
-          "ms": 3
-        },
-        {
-          "name": "BR: eliminados muertos, finalista indultable y campeón liberable, sin autorrelleno prematuro",
-          "pass": true,
-          "ms": 62
-        },
-        {
-          "name": "Duelo a muerte y muerte ante bestia; indulto por trayectoria",
-          "pass": true,
-          "ms": 1
-        },
-        {
-          "name": "Bestias: tres niveles y exhibiciones seguras",
-          "pass": true,
-          "ms": 25
-        },
-        {
-          "name": "Tandas: pausa exacta, guardado de decisiones y continuación sin duplicados",
-          "pass": true,
-          "ms": 4
-        },
-        {
-          "name": "Autorrelleno, edición de capacidad, crear, retirar y libertad voluntaria",
-          "pass": true,
-          "ms": 1
-        },
-        {
-          "name": "Más Allá: récord independiente, resurrección con identidad conservada y una sola segunda oportunidad",
-          "pass": true,
-          "ms": 1
-        },
-        {
-          "name": "Olimpo: todos los formatos, atributos y carrera congelados, Elo y fama propios",
-          "pass": true,
-          "ms": 22
-        },
-        {
-          "name": "Perks de novato campeón: efecto mecánico comprobable sin mutar atributos",
-          "pass": true,
-          "ms": 0
-        },
-        {
-          "name": "Lesiones duran combates del herido, reducen rendimiento y no se curan al esperar",
-          "pass": true,
-          "ms": 5
-        },
-        {
-          "balance": {
-            "weak": 0.0012494301764667867,
-            "equal": 0.176,
-            "upset": 0.500896127512069,
-            "repeated20": 0.014666666666666666
-          }
-        },
-        {
-          "name": "Aprendizaje monotónico y antifarmeo: novedad, dificultad y límite asintótico",
-          "pass": true,
-          "ms": 59
-        },
-        {
-          "name": "Elo: suma cero en duelos y BR, victoria contra favorito da más",
-          "pass": true,
-          "ms": 0
-        },
-        {
-          "name": "Venganza: muerte real del mentor, objetivo correcto, discípulo vence y hazaña única",
-          "pass": true,
-          "ms": 1
-        },
-        {
-          "name": "Némesis y rivalidad conservan derrotas y cruces",
-          "pass": true,
-          "ms": 2
-        },
-        {
-          "name": "Emparejamiento: seis modos, equidad de participación y selección manual",
-          "pass": true,
-          "ms": 88
-        },
-        {
-          "name": "Guardado: corrupción rechazada, decisiones y tandas restauradas exactamente",
-          "pass": true,
-          "ms": 10
-        },
-        {
-          "name": "Atributos importados de 100 no bajan al aplicar el techo suave",
-          "pass": true,
-          "ms": 0
-        },
-        {
-          "name": "Migración de una partida real de Ludus Simple v2",
-          "pass": true,
-          "ms": 2
-        },
-        {
-          "stress": {
-            "events": 10000,
-            "bouts": 29554,
-            "entities": 26113,
-            "dead": 25382,
-            "olympus": 592,
-            "counts": {
-              "ludus:duel": 3500,
-              "ludus:cup": 1750,
-              "ludus:beast": 1750,
-              "ludus:br": 1749,
-              "afterlife:afterlife": 526,
-              "olympus:duel": 290,
-              "olympus:cup": 145,
-              "olympus:br": 145,
-              "olympus:beast": 145
-            }
-          }
-        },
-        {
-          "name": "Estrés: 10.000 eventos mixtos, muertes, decisiones, Olimpo y Más Allá",
-          "pass": true,
-          "ms": 177666
-        }
-      ]
-    }
-  }
+  "note": "Los 400 eventos de estrés y las pruebas de esta edición se ejecutaron sobre el motor entregado. Los cambios posteriores solo afectan presentación, etiquetas y reparto aleatorio de la vista previa."
 }
