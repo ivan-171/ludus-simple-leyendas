@@ -34,3 +34,7 @@ Los resultados están en `tests/engine-results.json` y `tests/browser-results.js
 No hay reloj, economía ni mercado. Las lesiones duran combates propios. La muerte y la libertad son estados separados y no borran registros. Los torneos amistosos no pueden producir bajas. Los atributos del Olimpo permanecen congelados.
 
 Créditos y licencias en `assets/vendor/CREDITS.md` y `LICENSE`.
+
+## V5.1 — Tabula de mármol
+
+Rediseño exclusivo de la edición autónoma de V5 publicada en `index.html`: piedra clara, tinta y púrpura, tablas de combate planas y una galería de gladiadores sin tarjetas. Mayor contraste en el estado de riesgo, fichas, registro y cuadro de torneo. Las seis secuencias JavaScript embebidas (motor, datos, arte, guardado e interfaz) y todos los gráficos preexistentes se mantienen íntegros; no se cambia el esquema de partida. Se actualiza la caché de la edición autónoma. Los ficheros fuente y antiguas suites de V3 permanecen como estaban.
